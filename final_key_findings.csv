@@ -1,0 +1,11 @@
+Analysis,Result
+Total Observations,10380
+States Covered,10
+Data Period,2021
+Highest Monitoring Month,October
+Highest Average BOD State,Delhi
+Highest Average FC State,Delhi
+Highest Average TC State,West Bengal
+Common BOD-FC Stations,720
+Stations with 6+ Paired Readings,550
+Spearman Correlation,0.0285
