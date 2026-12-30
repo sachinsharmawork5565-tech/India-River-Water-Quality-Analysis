@@ -187,7 +187,7 @@ axes[1].set_title(
     fontweight="bold"
 )
 
-axes[1].set_xlabel("Average Fecal Coliform")
+axes[1].set_xlabel("Average FC (MPN/100mL; log scale)")
 axes[1].set_ylabel("State")
 
 # Log scale because values vary widely
@@ -209,7 +209,7 @@ axes[2].set_title(
     fontweight="bold"
 )
 
-axes[2].set_xlabel("Average Total Coliform")
+axes[2].set_xlabel("Average TC (MPN/100mL; log scale)")
 axes[2].set_ylabel("State")
 
 axes[2].set_xscale("log")
@@ -290,7 +290,8 @@ print("Monthly trend charts created successfully!")
 # STEP 7: CORRELATION ANALYSIS
 
 correlation_df = pd.read_csv(
-    SUMMARY_DIR / "bod_fecal_coliform_station_comparison.csv"
+    SUMMARY_DIR / "bod_fecal_coliform_station_comparison.csv",
+    float_precision="round_trip"
 )
 
 # Calculate Spearman correlation using Pandas and NumPy
@@ -364,7 +365,8 @@ monthly_fc = pd.read_csv(SUMMARY_DIR / "monthly_fecal_coliform_summary.csv")
 monthly_tc = pd.read_csv(SUMMARY_DIR / "monthly_total_coliform_summary.csv")
 
 correlation_df = pd.read_csv(
-    SUMMARY_DIR / "bod_fecal_coliform_station_comparison.csv"
+    SUMMARY_DIR / "bod_fecal_coliform_station_comparison.csv",
+    float_precision="round_trip"
 )
 
 # Calculate Spearman correlation without SciPy

@@ -18,7 +18,7 @@ The following tools and Python libraries were used:
 - NumPy – Numerical operations and missing-value handling.
 - Matplotlib – Data visualization.
 - Seaborn – Visualization library imported in the project.
-- SciPy – Spearman correlation and statistical testing.
+- Microsoft Power BI – Interactive dashboard.
 - Jupyter Notebook – Development and execution environment.
 
 ### 3. Data Collection and Loading
@@ -162,7 +162,7 @@ The BOD and Fecal Coliform comparison identified 720 common station groups. A fi
 
 The Spearman correlation was approximately 0.0285, indicating a negligible monotonic relationship between the two station-level averages.
 
-The analysis also used SciPy's `spearmanr()` function to calculate the correlation coefficient and p-value.
+Spearman correlation was calculated with pandas rank correlation; the dashboard uses NumPy on the ranked values. No p-value was calculated in the final notebook.
 
 Correlation does not establish causation.
 
@@ -196,6 +196,8 @@ The dashboard presents important analytical results through:
 - State-wise water quality comparisons.
 - Monthly water quality trends.
 - Correlation analysis.
+
+A two-page Power BI report was also completed, with an overview and data quality/insights page.
 
 Dashboard files are stored in:
 
@@ -236,4 +238,4 @@ The project followed a structured data analytics workflow, beginning with raw da
 
 Python libraries were used to transform state-wise biological water quality monitoring records into analytical summaries, visualizations, and business recommendations.
 
-The methodology provides a foundation for further water quality monitoring analysis and future integration with tools such as Power BI.
+The methodology provides a foundation for further water quality monitoring analysis and the completed Power BI report.

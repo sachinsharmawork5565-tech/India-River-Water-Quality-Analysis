@@ -68,7 +68,7 @@ The project can be improved further through:
 - Comparing seasonal variations.
 - Improving data completeness.
 - Adding more advanced statistical analysis.
-- Developing an interactive dashboard using Power BI or Streamlit.
+- Extending the completed Power BI dashboard with additional years and geographic analysis.
 - Integrating additional environmental parameters.
 
 ### 7. Final Conclusion

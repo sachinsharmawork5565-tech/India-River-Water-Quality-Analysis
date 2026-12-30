@@ -14,6 +14,8 @@ The analysis focuses on three major parameters:
 
 ### 2. Data Sources and Organization
 
+Source: CPCB, [Surface Water Quality (Manual – Biological Parameters)](https://nwdp.nwic.gov.in/dataset/surface-water-quality-manual-biological-parameters-cpcb), via the National Water Data Portal. See the [portal copyright policy](https://nwdp.nwic.gov.in/en/footer/copyrightPolicy). The catalog covers 2021–2025; the supplied files contain observations from 2021.
+
 The raw data is organized into 10 state-wise CSV files stored in:
 
 `data/raw_data/biological/`
@@ -109,7 +111,7 @@ These missing values are important limitations when interpreting averages and co
 
 ### 8. Dataset Limitations
 
-- The analysis covers 10 states, not all states of India.
+- The analysis covers 10 selected jurisdictions, not all of India. Some stations may monitor other surface waterbodies, and station-level waterbody classifications were not independently verified.
 - The cleaned dataset used in this project covers the year 2021.
 - Missing values vary significantly across water quality parameters.
 - Monitoring records may differ between states and stations.

@@ -62,7 +62,7 @@ The project used the following technologies:
 - **NumPy:** Numerical calculations and data processing.
 - **Matplotlib:** Data visualization and chart creation.
 - **Seaborn:** Imported as a visualization library.
-- **SciPy:** Statistical analysis, including Spearman correlation.
+- **Microsoft Power BI:** Interactive dashboard; Spearman correlation is calculated using pandas/NumPy.
 - **Jupyter Notebook:** Writing and executing the main analysis.
 - **Visual Studio Code:** Development environment.
 
@@ -139,7 +139,7 @@ The project includes:
 
 The project involved data loading, data cleaning, preprocessing, exploratory data analysis, statistical analysis, data visualization, dashboard development, and interpretation of analytical findings using Python.
 
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy, Jupyter Notebook.
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Microsoft Power BI.
 
 ---
 
